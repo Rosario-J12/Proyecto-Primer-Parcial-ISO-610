@@ -1,0 +1,73 @@
+﻿@model ControlAsistencia.Models.Persona
+@{
+    ViewBag.Title = "Detalles de Persona";
+}
+
+<div class="container">
+    <h2><i class="glyphicon glyphicon-user"></i> Detalles de la Persona</h2>
+
+    <div class="panel panel-info">
+        <div class="panel-heading"><h4>InformaciÃ³n Personal</h4></div>
+        <div class="panel-body">
+            <dl class="dl-horizontal">
+                <dt>@Html.DisplayNameFor(model => model.Nombre)</dt>
+                <dd>@Html.DisplayFor(model => model.Nombre)</dd>
+                <dt>@Html.DisplayNameFor(model => model.Apellido)</dt>
+                <dd>@Html.DisplayFor(model => model.Apellido)</dd>
+            </dl>
+        </div>
+    </div>
+
+    @if (Model.Asistencias != null && Model.Asistencias.Any())
+    {
+        <div class="panel panel-default">
+            <div class="panel-heading"><h4>Historial de Asistencias</h4></div>
+            <div class="panel-body">
+                <table class="table table-striped">
+                    <thead>
+                        <tr>
+                            <th>Fecha</th>
+                            <th>Estado</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var asistencia in Model.Asistencias.OrderByDescending(a => a.Fecha))
+                        {
+                            <tr>
+                                <td>@asistencia.Fecha.ToShortDateString()</td>
+                                <td>
+                                    @if (asistencia.Estado == "Presente")
+                                    {
+                                        <span class="label label-success">@asistencia.Estado</span>
+                                    }
+                                    else if (asistencia.Estado == "Ausente")
+                                    {
+                                        <span class="label label-danger">@asistencia.Estado</span>
+                                    }
+                                    else if (asistencia.Estado == "Tarde")
+                                    {
+                                        <span class="label label-warning">@asistencia.Estado</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="label label-info">@asistencia.Estado</span>
+                                    }
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    }
+    else
+    {
+        <div class="alert alert-info">No hay registros de asistencia para esta persona.</div>
+    }
+
+    <p>
+        @Html.ActionLink("Editar", "Edit", new { id = Model.Id }, new { @class = "btn btn-warning" })
+        @Html.ActionLink("Eliminar", "Delete", new { id = Model.Id }, new { @class = "btn btn-danger" })
+        @Html.ActionLink("Volver a la lista", "Index", null, new { @class = "btn btn-default" })
+    </p>
+</div>

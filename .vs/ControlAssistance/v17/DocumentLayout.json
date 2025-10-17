@@ -1,0 +1,326 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dani_\\source\\repos\\ControlAssistance\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E1A9A16A-1322-4216-8DC4-123890F28B95}|ControlAssistance\\ControlAssistance.csproj|c:\\users\\dani_\\source\\repos\\controlassistance\\controlassistance\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E1A9A16A-1322-4216-8DC4-123890F28B95}|ControlAssistance\\ControlAssistance.csproj|solutionrelative:controlassistance\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1A9A16A-1322-4216-8DC4-123890F28B95}|ControlAssistance\\ControlAssistance.csproj|c:\\users\\dani_\\source\\repos\\controlassistance\\controlassistance\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E1A9A16A-1322-4216-8DC4-123890F28B95}|ControlAssistance\\ControlAssistance.csproj|solutionrelative:controlassistance\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1A9A16A-1322-4216-8DC4-123890F28B95}|ControlAssistance\\ControlAssistance.csproj|c:\\users\\dani_\\source\\repos\\controlassistance\\controlassistance\\controllers\\personascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1A9A16A-1322-4216-8DC4-123890F28B95}|ControlAssistance\\ControlAssistance.csproj|solutionrelative:controlassistance\\controllers\\personascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1A9A16A-1322-4216-8DC4-123890F28B95}|ControlAssistance\\ControlAssistance.csproj|c:\\users\\dani_\\source\\repos\\controlassistance\\controlassistance\\views\\asistencias\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E1A9A16A-1322-4216-8DC4-123890F28B95}|ControlAssistance\\ControlAssistance.csproj|solutionrelative:controlassistance\\views\\asistencias\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1A9A16A-1322-4216-8DC4-123890F28B95}|ControlAssistance\\ControlAssistance.csproj|c:\\users\\dani_\\source\\repos\\controlassistance\\controlassistance\\views\\asistencias\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E1A9A16A-1322-4216-8DC4-123890F28B95}|ControlAssistance\\ControlAssistance.csproj|solutionrelative:controlassistance\\views\\asistencias\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1A9A16A-1322-4216-8DC4-123890F28B95}|ControlAssistance\\ControlAssistance.csproj|c:\\users\\dani_\\source\\repos\\controlassistance\\controlassistance\\controllers\\asistenciascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1A9A16A-1322-4216-8DC4-123890F28B95}|ControlAssistance\\ControlAssistance.csproj|solutionrelative:controlassistance\\controllers\\asistenciascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1A9A16A-1322-4216-8DC4-123890F28B95}|ControlAssistance\\ControlAssistance.csproj|c:\\users\\dani_\\source\\repos\\controlassistance\\controlassistance\\views\\asistencias\\registrarporfecha.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E1A9A16A-1322-4216-8DC4-123890F28B95}|ControlAssistance\\ControlAssistance.csproj|solutionrelative:controlassistance\\views\\asistencias\\registrarporfecha.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1A9A16A-1322-4216-8DC4-123890F28B95}|ControlAssistance\\ControlAssistance.csproj|c:\\users\\dani_\\source\\repos\\controlassistance\\controlassistance\\views\\asistencias\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E1A9A16A-1322-4216-8DC4-123890F28B95}|ControlAssistance\\ControlAssistance.csproj|solutionrelative:controlassistance\\views\\asistencias\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1A9A16A-1322-4216-8DC4-123890F28B95}|ControlAssistance\\ControlAssistance.csproj|c:\\users\\dani_\\source\\repos\\controlassistance\\controlassistance\\views\\personas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E1A9A16A-1322-4216-8DC4-123890F28B95}|ControlAssistance\\ControlAssistance.csproj|solutionrelative:controlassistance\\views\\personas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1A9A16A-1322-4216-8DC4-123890F28B95}|ControlAssistance\\ControlAssistance.csproj|c:\\users\\dani_\\source\\repos\\controlassistance\\controlassistance\\models\\personas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1A9A16A-1322-4216-8DC4-123890F28B95}|ControlAssistance\\ControlAssistance.csproj|solutionrelative:controlassistance\\models\\personas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1A9A16A-1322-4216-8DC4-123890F28B95}|ControlAssistance\\ControlAssistance.csproj|c:\\users\\dani_\\source\\repos\\controlassistance\\controlassistance\\views\\personas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E1A9A16A-1322-4216-8DC4-123890F28B95}|ControlAssistance\\ControlAssistance.csproj|solutionrelative:controlassistance\\views\\personas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1A9A16A-1322-4216-8DC4-123890F28B95}|ControlAssistance\\ControlAssistance.csproj|c:\\users\\dani_\\source\\repos\\controlassistance\\controlassistance\\views\\personas\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E1A9A16A-1322-4216-8DC4-123890F28B95}|ControlAssistance\\ControlAssistance.csproj|solutionrelative:controlassistance\\views\\personas\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1A9A16A-1322-4216-8DC4-123890F28B95}|ControlAssistance\\ControlAssistance.csproj|c:\\users\\dani_\\source\\repos\\controlassistance\\controlassistance\\views\\personas\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E1A9A16A-1322-4216-8DC4-123890F28B95}|ControlAssistance\\ControlAssistance.csproj|solutionrelative:controlassistance\\views\\personas\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1A9A16A-1322-4216-8DC4-123890F28B95}|ControlAssistance\\ControlAssistance.csproj|c:\\users\\dani_\\source\\repos\\controlassistance\\controlassistance\\views\\personas\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E1A9A16A-1322-4216-8DC4-123890F28B95}|ControlAssistance\\ControlAssistance.csproj|solutionrelative:controlassistance\\views\\personas\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1A9A16A-1322-4216-8DC4-123890F28B95}|ControlAssistance\\ControlAssistance.csproj|c:\\users\\dani_\\source\\repos\\controlassistance\\controlassistance\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{E1A9A16A-1322-4216-8DC4-123890F28B95}|ControlAssistance\\ControlAssistance.csproj|solutionrelative:controlassistance\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1A9A16A-1322-4216-8DC4-123890F28B95}|ControlAssistance\\ControlAssistance.csproj|c:\\users\\dani_\\source\\repos\\controlassistance\\controlassistance\\models\\controlasistenciacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1A9A16A-1322-4216-8DC4-123890F28B95}|ControlAssistance\\ControlAssistance.csproj|solutionrelative:controlassistance\\models\\controlasistenciacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1A9A16A-1322-4216-8DC4-123890F28B95}|ControlAssistance\\ControlAssistance.csproj|c:\\users\\dani_\\source\\repos\\controlassistance\\controlassistance\\models\\registroasistenciaviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1A9A16A-1322-4216-8DC4-123890F28B95}|ControlAssistance\\ControlAssistance.csproj|solutionrelative:controlassistance\\models\\registroasistenciaviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1A9A16A-1322-4216-8DC4-123890F28B95}|ControlAssistance\\ControlAssistance.csproj|c:\\users\\dani_\\source\\repos\\controlassistance\\controlassistance\\models\\asistencias.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1A9A16A-1322-4216-8DC4-123890F28B95}|ControlAssistance\\ControlAssistance.csproj|solutionrelative:controlassistance\\models\\asistencias.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\dani_\\source\\repos\\ControlAssistance\\ControlAssistance\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "ControlAssistance\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\dani_\\source\\repos\\ControlAssistance\\ControlAssistance\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "ControlAssistance\\Views\\Home\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-12T00:22:01.563Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\dani_\\source\\repos\\ControlAssistance\\ControlAssistance\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ControlAssistance\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\dani_\\source\\repos\\ControlAssistance\\ControlAssistance\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ControlAssistance\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-12T00:14:40.835Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\dani_\\source\\repos\\ControlAssistance\\ControlAssistance\\Views\\Asistencias\\Delete.cshtml",
+              "RelativeDocumentMoniker": "ControlAssistance\\Views\\Asistencias\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\dani_\\source\\repos\\ControlAssistance\\ControlAssistance\\Views\\Asistencias\\Delete.cshtml",
+              "RelativeToolTip": "ControlAssistance\\Views\\Asistencias\\Delete.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAEAAAACAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-12T00:11:38.403Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RegistrarPorFecha.cshtml",
+              "DocumentMoniker": "C:\\Users\\dani_\\source\\repos\\ControlAssistance\\ControlAssistance\\Views\\Asistencias\\RegistrarPorFecha.cshtml",
+              "RelativeDocumentMoniker": "ControlAssistance\\Views\\Asistencias\\RegistrarPorFecha.cshtml",
+              "ToolTip": "C:\\Users\\dani_\\source\\repos\\ControlAssistance\\ControlAssistance\\Views\\Asistencias\\RegistrarPorFecha.cshtml",
+              "RelativeToolTip": "ControlAssistance\\Views\\Asistencias\\RegistrarPorFecha.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-12T00:01:07.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\dani_\\source\\repos\\ControlAssistance\\ControlAssistance\\Views\\Asistencias\\Index.cshtml",
+              "RelativeDocumentMoniker": "ControlAssistance\\Views\\Asistencias\\Index.cshtml",
+              "ToolTip": "C:\\Users\\dani_\\source\\repos\\ControlAssistance\\ControlAssistance\\Views\\Asistencias\\Index.cshtml",
+              "RelativeToolTip": "ControlAssistance\\Views\\Asistencias\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB8AAAAOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-11T23:54:05.635Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\dani_\\source\\repos\\ControlAssistance\\ControlAssistance\\Views\\Personas\\Edit.cshtml",
+              "RelativeDocumentMoniker": "ControlAssistance\\Views\\Personas\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\dani_\\source\\repos\\ControlAssistance\\ControlAssistance\\Views\\Personas\\Edit.cshtml",
+              "RelativeToolTip": "ControlAssistance\\Views\\Personas\\Edit.cshtml",
+              "ViewState": "AQIAABIAAAAAAAAAAAAAAC8AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-11T23:39:02.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\dani_\\source\\repos\\ControlAssistance\\ControlAssistance\\Views\\Personas\\Create.cshtml",
+              "RelativeDocumentMoniker": "ControlAssistance\\Views\\Personas\\Create.cshtml",
+              "ToolTip": "C:\\Users\\dani_\\source\\repos\\ControlAssistance\\ControlAssistance\\Views\\Personas\\Create.cshtml",
+              "RelativeToolTip": "ControlAssistance\\Views\\Personas\\Create.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAABJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-11T23:37:11.191Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\dani_\\source\\repos\\ControlAssistance\\ControlAssistance\\Web.config",
+              "RelativeDocumentMoniker": "ControlAssistance\\Web.config",
+              "ToolTip": "C:\\Users\\dani_\\source\\repos\\ControlAssistance\\ControlAssistance\\Web.config",
+              "RelativeToolTip": "ControlAssistance\\Web.config",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAACFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-10-11T22:21:26.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AsistenciasController.cs",
+              "DocumentMoniker": "C:\\Users\\dani_\\source\\repos\\ControlAssistance\\ControlAssistance\\Controllers\\AsistenciasController.cs",
+              "RelativeDocumentMoniker": "ControlAssistance\\Controllers\\AsistenciasController.cs",
+              "ToolTip": "C:\\Users\\dani_\\source\\repos\\ControlAssistance\\ControlAssistance\\Controllers\\AsistenciasController.cs",
+              "RelativeToolTip": "ControlAssistance\\Controllers\\AsistenciasController.cs",
+              "ViewState": "AQIAANsAAAAAAAAAAAAnwOgAAAA/AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T23:06:50.006Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PersonasController.cs",
+              "DocumentMoniker": "C:\\Users\\dani_\\source\\repos\\ControlAssistance\\ControlAssistance\\Controllers\\PersonasController.cs",
+              "RelativeDocumentMoniker": "ControlAssistance\\Controllers\\PersonasController.cs",
+              "ToolTip": "C:\\Users\\dani_\\source\\repos\\ControlAssistance\\ControlAssistance\\Controllers\\PersonasController.cs",
+              "RelativeToolTip": "ControlAssistance\\Controllers\\PersonasController.cs",
+              "ViewState": "AQIAABUAAAAAAAAAAAAnwCAAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T23:04:16.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\dani_\\source\\repos\\ControlAssistance\\ControlAssistance\\Views\\Asistencias\\Edit.cshtml",
+              "RelativeDocumentMoniker": "ControlAssistance\\Views\\Asistencias\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\dani_\\source\\repos\\ControlAssistance\\ControlAssistance\\Views\\Asistencias\\Edit.cshtml",
+              "RelativeToolTip": "ControlAssistance\\Views\\Asistencias\\Edit.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADUAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-12T00:08:43.35Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "RegistroAsistenciaViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\dani_\\source\\repos\\ControlAssistance\\ControlAssistance\\Models\\RegistroAsistenciaViewModel.cs",
+              "RelativeDocumentMoniker": "ControlAssistance\\Models\\RegistroAsistenciaViewModel.cs",
+              "ToolTip": "C:\\Users\\dani_\\source\\repos\\ControlAssistance\\ControlAssistance\\Models\\RegistroAsistenciaViewModel.cs",
+              "RelativeToolTip": "ControlAssistance\\Models\\RegistroAsistenciaViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABgAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T23:02:21.134Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "index.cshtml",
+              "DocumentMoniker": "C:\\Users\\dani_\\source\\repos\\ControlAssistance\\ControlAssistance\\Views\\Personas\\index.cshtml",
+              "RelativeDocumentMoniker": "ControlAssistance\\Views\\Personas\\index.cshtml",
+              "ToolTip": "C:\\Users\\dani_\\source\\repos\\ControlAssistance\\ControlAssistance\\Views\\Personas\\index.cshtml",
+              "RelativeToolTip": "ControlAssistance\\Views\\Personas\\index.cshtml",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAIAAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-11T23:11:36.058Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Personas.cs",
+              "DocumentMoniker": "C:\\Users\\dani_\\source\\repos\\ControlAssistance\\ControlAssistance\\Models\\Personas.cs",
+              "RelativeDocumentMoniker": "ControlAssistance\\Models\\Personas.cs",
+              "ToolTip": "C:\\Users\\dani_\\source\\repos\\ControlAssistance\\ControlAssistance\\Models\\Personas.cs",
+              "RelativeToolTip": "ControlAssistance\\Models\\Personas.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAAACMAAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T22:48:21.427Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\dani_\\source\\repos\\ControlAssistance\\ControlAssistance\\Views\\Personas\\Delete.cshtml",
+              "RelativeDocumentMoniker": "ControlAssistance\\Views\\Personas\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\dani_\\source\\repos\\ControlAssistance\\ControlAssistance\\Views\\Personas\\Delete.cshtml",
+              "RelativeToolTip": "ControlAssistance\\Views\\Personas\\Delete.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACIAAAAGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-11T23:39:40.42Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\dani_\\source\\repos\\ControlAssistance\\ControlAssistance\\Views\\Personas\\Details.cshtml",
+              "RelativeDocumentMoniker": "ControlAssistance\\Views\\Personas\\Details.cshtml",
+              "ToolTip": "C:\\Users\\dani_\\source\\repos\\ControlAssistance\\ControlAssistance\\Views\\Personas\\Details.cshtml",
+              "RelativeToolTip": "ControlAssistance\\Views\\Personas\\Details.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACEAAABUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-11T23:40:34.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ControlAsistenciaContext.cs",
+              "DocumentMoniker": "C:\\Users\\dani_\\source\\repos\\ControlAssistance\\ControlAssistance\\Models\\ControlAsistenciaContext.cs",
+              "RelativeDocumentMoniker": "ControlAssistance\\Models\\ControlAsistenciaContext.cs",
+              "ToolTip": "C:\\Users\\dani_\\source\\repos\\ControlAssistance\\ControlAssistance\\Models\\ControlAsistenciaContext.cs",
+              "RelativeToolTip": "ControlAssistance\\Models\\ControlAsistenciaContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAA3AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T22:59:10.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Asistencias.cs",
+              "DocumentMoniker": "C:\\Users\\dani_\\source\\repos\\ControlAssistance\\ControlAssistance\\Models\\Asistencias.cs",
+              "RelativeDocumentMoniker": "ControlAssistance\\Models\\Asistencias.cs",
+              "ToolTip": "C:\\Users\\dani_\\source\\repos\\ControlAssistance\\ControlAssistance\\Models\\Asistencias.cs",
+              "RelativeToolTip": "ControlAssistance\\Models\\Asistencias.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB4AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T22:57:43.853Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
